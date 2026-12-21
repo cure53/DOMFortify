@@ -83,7 +83,7 @@
     "prettier": "^3.4.2",
     "qunit": "^3.0.0",
     "rimraf": "^6.0.1",
-    "rollup": "^4.28.1",
+    "rollup": "^5.0.2",
     "rollup-plugin-dts": "^6.1.1",
     "rollup-plugin-istanbul": "^6.0.0",
     "tslib": "^2.8.1",
